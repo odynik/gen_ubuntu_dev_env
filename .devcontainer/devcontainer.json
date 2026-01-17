@@ -1,0 +1,12 @@
+{
+  "name": "Ubuntu Dev",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "ubuntu-dev",
+  "workspaceFolder": "/workspace",
+  "extensions": [
+    "ms-python.python"
+  ],
+  "settings": {
+    "terminal.integrated.defaultProfile.linux": "bash"
+  }
+}
