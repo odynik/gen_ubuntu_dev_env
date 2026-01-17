@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  ubuntu-dev:
+    build: .
+    container_name: ubuntu-dev
+    ports:
+      - "2222:22"
+      - "4040:4040"
+    volumes:
+      - ./src:/workspace
+    tty: true
+    stdin_open: true
+    environment:
+      - PYTHONUNBUFFERED=1
